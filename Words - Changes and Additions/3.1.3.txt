@@ -1,0 +1,54 @@
+AUSTRALIAN ENGLISH DICTIONARY (AussieDic) - VERSION 3.1.3
+
+SUMMARY
+-------
+Dictionary entries before: 361,322 (3.1.2)
+Dictionary entries after:  361,505 (3.1.3)
+183 new entries, plus flag changes to 6 existing entries. Of the 285 words on the request list,
+89 were already accepted and 196 were not. All 285 are accepted now. Nothing was removed, and
+every word accepted by 3.1.2 is still accepted.
+Checked with Hunspell (spylls) against the finished dictionary file.
+
+CHANGES IN 3.1.3 (Wed 02 Dec 2026)
+----------------------------------
+Words added (183):
+Flags in brackets show which extra forms are also accepted: S plural, M possessive.
+
+Acronyms, initialisms and units (34)
+AACDS, AAX, AES, AGM, ASC, BSB, DDP, DoP, FX, GBP, GST, HDR, HIFU, LUFS, MnS, PCM, PETIG, SACD, SPDIF, UHD, UI, USD, VCA, VIN, XLR, nWb, ABIC (M), BUFORA (M), IEC (M), NEVS (M), OPEIU (M), DAW (S), EPC (S), VPN (S)
+
+Places (13)
+Barrenjoey (M), Beachmere (M), Broadmoor (M), Calamvale (M), Currumbin (M), Haverfordwest (M), Herbrandston (M), Morayfield (M), Murrumba (M), Nantycaws (M), Stapylton (M), Wollumbin (M), Yatala (M)
+
+Names and Surnames (15)
+Bakker (M), Emmerson (M), Foecke (M), Freney (M), Gilbow (M), Hiam (M), Hichens (M), Hinze (M),Hornibrook (M), José (M), Kriedeman (M), Lemana (M), Peña (M), Repila (M), Uhr
+
+Companies, brands and vehicles etc. (27)
+AOMEI (M), Airberlin (M), Airtable (M), Alamy (M), Blacksoil (M), Carpathia (M), Catapres (M),Cbus (M), Datsun (M), Elegoo (M), Energex (M), GloWild (M), Gumroad (M), Lancastria (M),LinkedIn (M), Metricon (M), Newsround (M), OceanGate (M), Patreon (M), Pleasuredome (M),Seqwater (M), Skoda (M), Songtradr (M), Spotify (M), Spyker (M), Vyvoidex (M), iHerb (M)
+
+Audio gear, music software and bands (26)
+Ableton (M), Accutronics (M), Behringer (M), Borgir (M), Cyhra (M), Drumtraks (M), EZplayer (M),Fostex (M), Gutterdämmerung (M), Kamelot (M), Karnivool (M), KeyLab (M), Landenburg (M),MyFender (M), MyPreSonus (M), Navidrome (M), Oberheim (M), Opeth (M), SimpleStereoSplitter (M),SoundFont (SM), Spectro (M), Stratocaster (SM), Tascam (M), Thinline (M), YouLean (M), humbucker (S)
+
+Software, file formats and web terms (22)
+HWiNFO (M), InDesign (M), MacOS (M), PowerShell (M), Rainloop (M), Rainmeter (M), SketchUp (M),Skulpt (M), Softaculous (M), Spoolman (M), phpMyAdmin (M), docx, img, io, png, viewBox, wav, www,xml, favicon (S), stylesheet (S), tooltip (S)
+
+Hyphenated and punctuated entries (5)
+N.Y, Patreon-only, RSVP'd, TGA-approved, lo-fi
+
+Common words and terms (41)
+backlighting, blockquote (S), brickwall (S), brickwalled, chillwave (S), commodified, cryptid (S),cybercrime (S), cybersecurity, derp, eponymously, gameplay, gummies, hyperpigmentation, impactful,infantilise, intermodulation, microcrack (S), microstructure (S), mixdown (S), oversaturated,pearlite, prosumer (S), radiofrequency, rebranding, reimagined, retrofuturism, retrowave (S),skatewear, slushie (S), submixing, synthpop, timbral, timeframe (S), tracklist (S),
+underutilisation, upvote (S), vaporwave (S), varispeed (S), wordmark (S), MkII
+
+Flags added to existing entries (6):
+    DAC/M -> DAC/MS (now accepts DACs)
+    DLL -> DLL/MS (now accepts DLLs)
+    BBQ -> BBQ/S (now accepts BBQs)
+    IR -> IR/S (now accepts IRs)
+    ebook -> ebook/S (now accepts ebooks)
+    luthier -> luthier/S (now accepts luthiers)
+
+Accepted through a lowercase entry, so no separate entry was needed:
+    PNG, DOCX, XML, WAV, IMG, WWW and IO are accepted through png, docx, xml, wav, img, www and io.
+    Tooltips, Stylesheets, Slushies, Brickwalled, Retrowave, Synthpop, Reimagined, Humbucker and Vaporwave are accepted through their lowercase entries. Ebooks and Luthiers are accepted through  the flag changes above.
+
+Manifest: version number set to 3.1.3 in manifest.json and changelog.txt. strict_min_version 128.0 and the description are unchanged. The META-INF signing folder was removed because the Mozilla signature is invalidated by any change to the files. 
